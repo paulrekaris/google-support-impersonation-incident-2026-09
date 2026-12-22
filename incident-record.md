@@ -23,6 +23,7 @@ All times are Melbourne time (AEST on this date) and approximate unless stated.
 | By 12 Sep | Sites page reported to Google. Incident reported to Scamwatch. Report sent to the company's security address. Call details, the Google email and screenshots retained. |
 | 13 Sep | FTC acknowledges my report. |
 | By 27 Sep | Report also lodged with the FBI's Internet Crime Complaint Center. Report forwarded to a named person at the company. |
+| 7 Oct, 5:51 am | A second Google "Verify recovery email" message arrives, from a different Gmail account I do not know. No one called me about it. I cannot say whether it is connected to the September call. |
 | 5 Dec | Third report to the company, a follow-up quoting the first and attaching the FTC acknowledgement. The company acknowledges the same day and says its security team will see it. |
 
 Note on sequence: this timeline follows my recollection when I reviewed the record in December 2026. My reports in September 2026 describe the Sites page before the Google email and do not mention the password request, the pressure to act quickly or my questions to the caller.
@@ -59,6 +60,8 @@ Looking back, these should have set off alarm bells sooner:
 
 ## Assessment
 
+**In incident terms.** This was an attempted account compromise, stopped before the caller gained access. I found no evidence of unauthorised access, so I treat it as an incident and not a data breach. I rate the likelihood of it succeeding as possible, because the caller was convincing and I had already entered my email address. I rate the consequence as high, because access to an email account can be used to reset the passwords on other accounts. After the steps I took, I rate the residual risk as low to moderate.
+
 **Established.** The call was unsolicited. The recovery-email message was genuine Google mail. It arrived within a minute of the caller predicting it. No credential or code left my control. The Sites page no longer loads. Whether Google removed it, the operator took it down, or something else happened is not known.
 
 **Inferred, not tested.** The prediction of a real Google email was probably meant to make the caller look like Google, and it did build my trust in him. A correct prediction shows that the caller controlled the trigger. It does not show that he worked for Google. By my recollection the email arrived before I entered my address on the Sites page, which suggests the caller already had my address. I have no way to confirm that.
@@ -84,8 +87,9 @@ Risk ratings follow the qualitative approach of ISO 31000 and ISO/IEC 27005 (see
 
 | Risk | Likelihood | Consequence | Treatment |
 |---|---|---|---|
+| This attempt succeeds: the caller gets my password and a code, and takes over my email account | Possible | High | Do not enter a password or share a code during a call. Use a passkey or multi-factor authentication. |
 | Further contact using the same or a new pretext | Possible | Moderate | Treat every inbound call claiming to be a platform as untrusted. End it and contact the organisation through a number you find yourself. |
-| My address already sits on target lists (the company told me of a leak in 2022) | Likely | Low to moderate | Expect more phishing. Do not reply to or click anything unsolicited. |
+| My address already sits on target lists (the company told me of a leak in 2022, and a second unexpected recovery email arrived in October 2026) | Likely | Low to moderate | Expect more phishing. Do not reply to or click anything unsolicited. |
 | A follow-up call impersonating police or ReportCyber and citing a fake cybercrime report built from breached data. Scamwatch warned of this pattern in December 2025 | Possible | High if acted on | Never read out a one-time PIN. Hang up and use contact details from the organisation's official site. |
 | A later attempt to take over the account through the recovery channel | Unlikely | High | Keep recovery details current. Use strong two-step verification. Review recovery settings after any unexpected Google message. |
 | The company named by the caller is not told, or does not act | Possible | Moderate | Report to that company directly and keep a copy. Do not rely on one channel. |

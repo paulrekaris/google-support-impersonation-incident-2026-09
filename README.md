@@ -2,7 +2,7 @@
 
 [![Licence: CC BY 4.0](https://img.shields.io/badge/Licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/) [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1338--9578-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-1338-9578) [![Type: incident record](https://img.shields.io/badge/Type-Incident_record-lightgrey)](incident-record.md) ![Incident: September 2026](https://img.shields.io/badge/Incident-September_2026-lightgrey) [![Standards referenced: ISO 27035, OVIC VPDSS, ASD ISM](https://img.shields.io/badge/Standards_referenced-ISO_27035%2C_OVIC_VPDSS%2C_ASD_ISM-lightgrey)](standards-mapping.md) ![Last updated: December 2026](https://img.shields.io/badge/Last_updated-December_2026-lightgrey) [![Cite this record](https://img.shields.io/badge/Cite-this_record-lightgrey)](#how-to-cite)
 
-In September 2026 someone rang me claiming to be from Google Support. The caller said a financial services company whose newsletter I subscribe to had been breached. This is my record of the call, how I responded and what I learnt from it.
+In September 2026 someone rang me claiming to be from Google Support. The caller said a financial services company whose newsletter I subscribe to had been breached. I gave him nothing beyond my email address and lost nothing. This is a practical guide to handling calls like it, with mine as the example.
 
 Author: Paul Rekaris, independent researcher, Melbourne, Australia   
 ORCID: https://orcid.org/0009-0000-1338-9578      
@@ -10,19 +10,21 @@ Last updated: 22 December 2026
 
 ## Purpose
 
-This record documents one social engineering incident so that others can recognise the pattern and respond faster. It has three aims:
+This guide is to help people spot a scam call and know what to do next.
 
-1. Record what happened, with times and evidence, so the account can be checked.
-2. Give anyone who receives a similar call a response guide grouped by urgency.
-3. Map the response against published incident management frameworks to help structure the review.
+The call I received ended well, but the impact could have been high. If I had given my password and a code, the caller could have taken over my email account. From there he could have read my messages, reset the passwords on my other accounts and pretended to be me.
 
-It is written for people who receive scam calls, for those who advise them, and for reviewers of incident handling. It is not legal, financial or security advice (see the [disclaimer](#disclaimer)). It does not show how common this method is, or that the company the caller named was breached.
+I have written it up in detail because a real example is easier to learn from than general advice, and because [Google warns about this type of call](https://support.google.com/faqs/answer/17170932).
+
+Most readers only need the [response guide](response-guide.md). The other two files are there for anyone who wants the detail, such as people who advise others on scams or work in security or policy.
+
+This is not legal, financial or security advice (see the [disclaimer](#disclaimer)). It does not show how common this method is, or that the company the caller named was breached.
 
 ## Contents
 
-- [incident-record.md](incident-record.md): timeline, the Google email, warning signs, what I did, assessment, indicators, risks and lessons learnt.
-- [response-guide.md](response-guide.md): what to do if this happens to you, grouped by urgency, and where to report.
-- [standards-mapping.md](standards-mapping.md): the response mapped to ISO, OVIC, ASD and PSPF, plus definitions and references.
+- **Start here:** [response-guide.md](response-guide.md): what to do if you get a call like this, grouped by urgency, how to handle unknown numbers, and where to report.
+- **The example:** [incident-record.md](incident-record.md): timeline, the Google email, warning signs, what I did, assessment, indicators, risks and lessons learnt.
+- **Background:** [standards-mapping.md](standards-mapping.md): how the response compares with ISO, OVIC, ASD and PSPF guidance, plus definitions and references.
 
 ## Summary
 

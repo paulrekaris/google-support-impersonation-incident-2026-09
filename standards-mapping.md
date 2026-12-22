@@ -79,6 +79,7 @@ Where a term comes from a standard or an agency, the source is named and is list
 
 | Term | Meaning |
 |---|---|
+| Attack surface | All the points where an attacker could try to get in. For a person, these include phone numbers, email accounts, recovery details and connected apps. |
 | Caller ID spoofing | Falsifying the number or name a call displays, so the call appears to come from another number or place. |
 | Case study | A detailed account of one incident. It illustrates a method and does not establish how common it is. |
 | Defanging | Altering a web address or email address so it cannot be clicked or opened by accident, for example writing hxxps and putting the dots in brackets. |
@@ -108,6 +109,7 @@ Where a term comes from a standard or an agency, the source is named and is list
 - ISO 31000:2018, Risk management, Guidelines: https://www.iso.org/standard/65694.html
 - ISO/IEC 27005:2022, Information security, cybersecurity and privacy protection, Guidance on managing information security risks: https://www.iso.org/standard/80585.html
 - National Institute of Standards and Technology, SP 800-61 Revision 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile, April 2025: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+- National Institute of Standards and Technology, SP 800-53 Revision 5, Security and Privacy Controls for Information Systems and Organizations, controls SA-15(5) and SC-7(5): https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - Australian Signals Directorate, Australian Cyber Security Centre, Help during a cybercrime: https://www.cyber.gov.au/guidance/help-during-a-cybercrime
 - Office of the Victorian Information Commissioner, Victorian Protective Data Security Standards 2.0, Implementation Guidance V2.4, January 2026: https://ovic.vic.gov.au/wp-content/uploads/2026/01/VPDSS-2.0-Implementation-Guidance-V2.4.pdf
 - Office of the Victorian Information Commissioner, Information Security Incident Notification Scheme, version 4.0, March 2026: https://ovic.vic.gov.au/wp-content/uploads/2026/07/2026-OVIC-Information-Security-Incident-Notification-Scheme-V4.0.pdf
@@ -116,6 +118,8 @@ Where a term comes from a standard or an agency, the source is named and is list
 - National Anti-Scam Centre, Scamwatch, "Scam alert: police and digital currency exchange impersonation scam", 10 December 2025: https://www.scamwatch.gov.au/about-us/news-and-alerts/scam-alert-police-and-digital-currency-exchange-impersonation-scam
 - Department of Home Affairs, Protective Security Policy Framework, Release 2025: https://www.protectivesecurity.gov.au/pspf-annual-release
 - VirusTotal, "How it works": https://docs.virustotal.com/docs/how-it-works
+- National Anti-Scam Centre, Scamwatch, "Phone scams": https://www.scamwatch.gov.au/types-of-scams/phone-scams
+- Australian Communications and Media Authority, "Phone and SMS scams": https://www.acma.gov.au/phone-and-sms-scams
 - National Cyber Security Centre (UK), "Phishing scams: If you've shared sensitive information", version 2.0, reviewed 5 September 2022: https://www.ncsc.gov.uk/collection/phishing-scams/what-to-do
 - National Anti-Scam Centre, Scamwatch, "What to do if you've been scammed": https://www.scamwatch.gov.au/stop-check-protect/what-to-do-if-youve-been-scammed
 - Google, "Google Account Security Scam via Phone Call": https://support.google.com/faqs/answer/17170932

@@ -11,6 +11,8 @@ Sources for the standards named here are in the [references](standards-mapping.m
 
 This is a general guide only. Every incident is different, and not every step will apply to you. Consider your own circumstances, use your judgement, and get professional advice if you need it. See also the [disclaimer](README.md#disclaimer).
 
+If you hung up and gave nothing away, you may only need the critical steps, a quick check of your account and a report to Scamwatch. The later steps are for people who clicked a link, gave details or sent money, or who want to be thorough.
+
 If you are reading this late, start at the first step and work through those that apply to you.
 
 Steps are grouped by urgency. The sources behind them are under [How the steps were chosen](#how-the-steps-were-chosen).
@@ -67,6 +69,16 @@ ASD: Recover and Protect yourself. ISO/IEC 27035-1: lessons learnt. NIST: recove
 2. Review your recovery details and account security, then check them again from time to time.
 
 Treat unsolicited contact that refers to this record, or offers help with an incident like it, as possible fraud. Do not give information, evidence or account details in reply.
+
+## Handling calls from unknown numbers
+
+1. If you do not recognise the number, let the call go to voicemail where practical. [Scamwatch](https://www.scamwatch.gov.au/types-of-scams/phone-scams) and [ACMA](https://www.acma.gov.au/phone-and-sms-scams) both advise this. A real caller can leave a message.
+2. If you answer, do not give your name or confirm any details. Ask who is calling, which organisation they are from and what it is about (my suggestion).
+3. Do not rely on the answers. A scammer can give a false name and may already know your name or address. The number on your screen can be faked.
+4. To check, hang up and call the organisation on a number you find yourself, such as on its official website. Do not use contact details the caller gives you.
+5. Do not rely on blocking numbers. Scammers can fake or change them. It works better to reduce the ways in: silence unknown callers on your phone, use a passkey or multi-factor authentication, and remove old recovery details, devices and app access you no longer need.
+
+Step 5 borrows two ideas from [NIST SP 800-53 Revision 5](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final). They are "attack surface reduction" (SA-15(5)), which means giving attackers fewer ways in, and "deny by default, allow by exception" (SC-7(5)), which means letting in only what you have approved. NIST wrote them for organisations' systems and networks, and I have applied the ideas to a personal phone and account.
 
 ## How the steps were chosen
 
