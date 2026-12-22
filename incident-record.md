@@ -24,7 +24,7 @@ All times are Melbourne time (AEST on this date) and approximate unless stated.
 | 13 Sep | FTC acknowledges my report. |
 | By 27 Sep | Report also lodged with the FBI's Internet Crime Complaint Center. Report forwarded to a named person at the company. |
 | 7 Oct, 5:51 am | A second Google "Verify recovery email" message arrives, from a different Gmail account I do not know. No one called me about it. I cannot say whether it is connected to the September call. |
-| 5 Dec | Third report to the company, a follow-up quoting the first and attaching the FTC acknowledgement. The company acknowledges the same day and says its security team will see it. |
+| 5 Dec | Third report to the company, a follow-up quoting the first and attaching the FTC acknowledgement. The company replies the same day, thanks me for reporting it to the authorities, and says it will make sure its security team sees the report so they can track these patterns. |
 
 Note on sequence: this timeline follows my recollection when I reviewed the record in December 2026. My reports in September 2026 describe the Sites page before the Google email and do not mention the password request, the pressure to act quickly or my questions to the caller.
 
