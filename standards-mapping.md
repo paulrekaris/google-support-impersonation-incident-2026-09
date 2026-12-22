@@ -124,6 +124,8 @@ Where a term comes from a standard or an agency, the source is named and is list
 - National Anti-Scam Centre, Scamwatch, "What to do if you've been scammed": https://www.scamwatch.gov.au/stop-check-protect/what-to-do-if-youve-been-scammed
 - IDCARE, "What is a remote access scam?", fact sheet: https://www.idcare.org/fact-sheets/remote-access-scam
 - Google, "Google Account Security Scam via Phone Call": https://support.google.com/faqs/answer/17170932
+- Google, "Sign in with app passwords": https://support.google.com/accounts/answer/185833
+- National Cyber Security Centre (Switzerland), "Week 38: Genuine Google emails, fake support and a dangerous back door", 22 September 2026: https://www.bacs.admin.ch/en/26w38-en
 - US Federal Trade Commission, "How To Recognize and Avoid Phishing Scams": https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams
 
 The standards are copyright ISO and are cited by clause only.

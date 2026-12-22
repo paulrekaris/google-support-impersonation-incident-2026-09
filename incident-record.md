@@ -41,7 +41,7 @@ The caller had almost certainly triggered it. The email exists because someone e
 Looking back, these should have set off alarm bells sooner:
 
 - **Urgency.** He created a sense of urgency. In hindsight there was no sensible reason for it. He sounded impatient when I placed him on hold to inspect the link.
-- **A realistic sign-in page.** The page closely resembled a Google sign-in screen. Appearance does not prove that a page is genuine.
+- **A realistic sign-in page.** The page closely resembled a Google sign-in screen. Appearance does not prove that a page is genuine. The Swiss National Cyber Security Centre advises that genuine Google sign-in pages are only at accounts.google.com.
 - **An unclear reason to log in.** He wanted me to log in and tell him what I saw. Google would not need me to do that.
 - **An explanation that did not add up.** I asked him to explain, and something about his reasoning was off.
 - **A request for my password.** This is where I stopped.
@@ -67,7 +67,9 @@ Looking back, these should have set off alarm bells sooner:
 
 **Inferred, not tested.** The prediction of a real Google email was probably meant to make the caller look like Google, and it did build my trust in him. A correct prediction shows that the caller controlled the trigger. It does not show that he worked for Google. By my recollection the email arrived before I entered my address on the Sites page, which suggests the caller already had my address. I have no way to confirm that.
 
-**Unknown.** What the caller would have done next, had I entered my password. Whether the company or any other party has had similar reports. Why the Sites page went dead.
+**Similar cases.** [Switzerland's National Cyber Security Centre described a similar scam](https://www.bacs.admin.ch/en/26w38-en) on 22 September 2026, ten days after my call. The attacker entered the victim's address as the recovery address for a Google account, which caused Google to send a genuine email. A caller claiming to be from Google Support then directed the victim to a login form on Google Sites. The similarities suggest a known method. They do not show that the same people were involved.
+
+**Unknown.** What the caller would have done next, had I entered my password. He may have tried to sign in at once, change the password and lock me out of my account. Whether the company has had similar reports. Why the Sites page went dead.
 
 ## Indicators
 

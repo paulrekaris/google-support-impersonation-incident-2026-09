@@ -28,7 +28,7 @@ ASD: Act now. ISO/IEC 27035-1: respond, contain.
 3. Do not enter a password, read out any code or approve any sign-in prompt because a caller asks you to. A verification email that arrives while the caller is on the line was set off by the caller or an associate (from this incident).
 4. If you have already clicked a link, close the page and enter nothing more.
 5. If you let the caller connect to your computer or phone, disconnect that device from the internet now. Turn off Wi-Fi and mobile data, unplug the network cable, or switch on aeroplane mode. Then use a different device you trust to change your banking, email and social media passwords, and contact your bank as in step 7. This follows [IDCARE's advice on remote access scams](https://www.idcare.org/fact-sheets/remote-access-scam).
-6. If you gave a password or code, change the password now from a device you trust.
+6. If you gave a password or code, change the password now from a device you trust. If you are locked out of your Google Account, start recovery at once at [g.co/recover](https://g.co/recover).
 7. If you sent money or gave bank or card details, contact your bank now using the number on its official website.
 
 [Google says it will never call you about your account security](https://support.google.com/faqs/answer/17170932). Other organisations, such as your bank, may call you. If one does, hang up and call back on the number on its official website.
@@ -41,7 +41,7 @@ ASD: Act now. ISO/IEC 27035-1: respond, contain.
 
 1. Capture evidence: screenshots, the calling number, times, and the full headers of any email. Pages like the one used here can disappear (from this incident).
 2. If an unknown account has claimed your address, use the platform's own removal option (from this incident).
-3. Review account activity, signed-in devices, third-party connections, forwarding rules, delegated access and recovery details.
+3. Review account activity, signed-in devices, third-party connections, forwarding rules, delegated access and recovery details. Remove anything you do not recognise. If you gave your password or a code, also sign out of all active sessions and delete every [app password](https://support.google.com/accounts/answer/185833), which lets an app or device access your Google Account. This follows [advice from Switzerland's National Cyber Security Centre](https://www.bacs.admin.ch/en/26w38-en).
 4. If you clicked a link, update your security software and start a full scan. ASD, the UK's NCSC and the US FTC all advise a scan if you may have opened something harmful.
 
 ### Important: do the same day
