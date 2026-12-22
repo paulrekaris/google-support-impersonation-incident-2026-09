@@ -55,7 +55,7 @@ Looking back, these should have set off alarm bells sooner:
 4. Immediately afterwards, searched my computer for malware and cookies, and checked my downloads, installed apps and files for unexpected activity and unfamiliar programs.
 5. Checked the Sites link on VirusTotal on 12 September 2026. It did not flag the link as unsafe. That does not prove the page was safe. I still treated it as a scam.
 6. Strengthened my Gmail security settings and changed my password.
-7. Found nothing unexpected in the scan or in the file, download and app checks. I saved the link, then deleted the browser history entry for privacy. My screenshots and reports still show the visit.
+7. Found nothing unexpected in the scan or in the file, download and app checks. I saved the link, then deleted the browser history entry for privacy. My screenshots and reports record the visit.
 8. Preserved evidence: call details, the Google message, screenshots.
 9. Reported to the platform being abused (Google), the company named by the caller, and three public bodies (Scamwatch, the FTC and IC3).
 
