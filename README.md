@@ -20,7 +20,7 @@ I have written it up in detail because a real example is easier to learn from th
 
 Most readers only need the [response guide](response-guide.md). The other two files have more detail for people who work in security or policy or advise others about scams.
 
-This is not legal, financial or security advice (see the [disclaimer](#disclaimer)). This covers one call. It cannot show how common this scam is. It is not evidence that the company the caller named was breached.
+This is not legal, financial or security advice (see the [disclaimer](#disclaimer)). It covers one call, so it cannot show how common this scam is, and it is not evidence that the company the caller named was breached.
 
 ## Contents
 
@@ -42,21 +42,21 @@ This covers one incident. I wrote it to help people recognise this type of scam 
 
 I kept the original emails, screenshots and other evidence. I did not publish them here. I also left out details that could identify other people.
 
-The caller named a financial services company whose newsletter I subscribe to. I have withheld its name for privacy and security reasons. I hold no evidence of a data breach at the company in 2026, and none has been confirmed to me. I only have the caller's word for it.
+The caller named a financial services company whose newsletter I subscribe to. I left out its name for privacy and security reasons. I have no evidence that the company had a data breach in 2026, and no one has confirmed one to me. I only have the caller's word for it.
 
-One known leak could explain how the caller linked me to the company. In 2022 the company emailed me to say that my email address had been leaked when its email provider was compromised. It said the data included my first name, my email address, in some cases a city, and how I joined the list. That fits the caller's story, but it does not show that this leak is where he got my details, because leaked lists can be copied and sold widely. I hold the notice privately.
+One known leak could explain how the caller linked me to the company. In 2022 the company emailed me to say that my email address had been leaked when its email provider was compromised. It said the data included my first name, my email address, in some cases a city, and how I joined the list. That fits the caller's story, but it does not show that this leak is where he got my details, because leaked lists can be copied and sold widely. I kept the notice but did not publish it.
 
-I do not know how the caller had my phone number. The company's email to me did not list phone numbers. A separate notice it issued in 2022, about another supplier, did list them, but I do not believe I gave the company my number and cannot verify it. Another leaked or scraped source, or a public listing, is possible, and I have not tested them.
+I do not know how the caller had my phone number. The company's email to me did not list phone numbers. A separate notice it issued in 2022, about another supplier, did list them, but I do not believe I gave the company my number and cannot verify it. He may have got it from another leaked or scraped source, or a public listing. I have not checked.
 
 I used ISO, OVIC, ASD and NIST guidance in [standards-mapping.md](standards-mapping.md) to organise the review. I do not claim to meet any of those standards.
 
-OVIC defines an information security incident as one or more related, identified security events that can harm an organisation, its assets or individuals, or compromise its operations. The call, the fake page and the recovery-email request were related events that could have harmed me, so I treat this as an incident. It did not affect public sector information.
+OVIC defines an information security incident as one or more related, identified security events that can harm an organisation, its assets or individuals, or compromise its operations. The call, the fake page and the recovery-email request were related events, and they could have harmed me, so I treat this as an incident. It did not affect public sector information.
 
 ## How to cite
 
 Rekaris, P. (2026). Google Support impersonation: a social engineering incident record. GitHub. https://github.com/paulrekaris/google-support-impersonation-incident-2026-09
 
-The citation details are also held in [CITATION.cff](CITATION.cff).
+The citation details are also in [CITATION.cff](CITATION.cff).
 
 ## About the author
 

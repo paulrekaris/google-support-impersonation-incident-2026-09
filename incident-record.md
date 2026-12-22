@@ -30,7 +30,7 @@ Note on sequence: this timeline follows my recollection when I reviewed the reco
 
 ## The Google email
 
-The message was a genuine Google notice titled "Verify recovery email". It said an unfamiliar Gmail account wanted to use my address as its recovery email, gave a code valid for 24 hours, and offered a link to remove my address from that account. I did not use or share the code. I used the removal link. The full headers are retained.
+The message was a genuine Google notice titled "Verify recovery email". It said an unfamiliar Gmail account wanted to use my address as its recovery email, gave a code valid for 24 hours, and offered a link to remove my address from that account. I did not use or share the code. I used the removal link. I kept the full headers.
 
 This email made me trust the caller. He told me to expect it. About a minute later, a real email from Google arrived in my inbox.
 
@@ -61,22 +61,22 @@ Looking back, these should have set off alarm bells sooner:
 
 ## Assessment
 
-**In incident terms.** This was an attempted account compromise, stopped before the caller gained access. I found no evidence of unauthorised access, so I treat it as an incident and not a data breach. I rate the likelihood of it succeeding as possible, because the caller was convincing and I had already entered my email address. I rate the consequence as high, because access to an email account can be used to reset the passwords on other accounts. After the steps I took, I rate the residual risk as low to moderate.
+**In incident-response terms,** this was an attempted account compromise that I stopped before the caller gained access. I found no evidence of unauthorised access, so I treat it as an incident and not a data breach. I rate the likelihood of it succeeding as possible, because the caller was convincing and I had already entered my email address. I rate the consequence as high, because access to an email account can be used to reset the passwords on other accounts. After the steps I took, I rate the residual risk as low to moderate.
 
-**Established.** The call was unsolicited. The recovery-email message was genuine Google mail. It arrived within a minute of the caller predicting it. I did not give the caller a password or code. The Sites page no longer loads. Whether Google removed it, the operator took it down, or something else happened is not known.
+**Established:** the call was unsolicited. The recovery-email message was genuine Google mail. It arrived within a minute of the caller predicting it. I did not give the caller a password or code. The Sites page no longer loads. I do not know whether Google removed it, the operator took it down, or something else happened.
 
-**Inferred, not tested.** The prediction of a real Google email was probably meant to make the caller look like Google, and it did build my trust in him. He could predict it because he or someone working with him had probably triggered it. That does not mean he worked for Google. By my recollection the email arrived before I entered my address on the Sites page, which suggests the caller already had my address. I have no way to confirm that.
+**Inferred, not tested.** He probably told me to expect a real Google email so that he would seem to be from Google, and it did make me trust him. He could predict it because he or someone working with him had probably triggered it. That does not mean he worked for Google. By my recollection the email arrived before I entered my address on the Sites page, which suggests the caller already had my address. I have no way to confirm that.
 
 **Similar cases.** [Switzerland's National Cyber Security Centre described a similar scam](https://www.bacs.admin.ch/en/26w38-en) on 22 September 2026, ten days after my call. The attacker entered the victim's address as the recovery address for a Google account, which caused Google to send a genuine email. A caller claiming to be from Google Support then directed the victim to a login form on Google Sites. The similarities suggest a known method. They do not show that the same people were involved.
 
-**Unknown.** What the caller would have done next, had I entered my password. He may have tried to sign in at once, change the password and lock me out of my account. Whether the company has had similar reports. Why the Sites page went dead.
+**Unknown.** I do not know what the caller would have done next if I had entered my password. He may have tried to sign in at once, change the password and lock me out of my account. I also do not know whether the company has had similar reports, or why the Sites page went dead.
 
 ## Indicators
 
 These details help others recognise the scam. The call was international and showed a New York City area code. Numbers can be faked, and internet (VoIP) numbers are not tied to a place. This does not show where the caller was.
 
-- Calling number: +1 646 807 XXXX (New York City area code, international call to Melbourne, 12 September 2026). The last four digits are masked because callers often spoof numbers, which can belong to unrelated people, and numbers are reassigned. The full number is held in my private evidence.
-- Name used: the caller gave a name. It is not published here, because it is likely an alias and could belong to an unrelated person. It is recorded in my private evidence.
+- Calling number: +1 646 807 XXXX (New York City area code, international call to Melbourne, 12 September 2026). The last four digits are masked because callers often spoof numbers, which can belong to unrelated people, and numbers are reassigned. I kept the full number privately.
+- Name used: the caller gave a name. I have not published it, because it is likely an alias and could belong to an unrelated person. I kept it privately.
 - Number quoted for credibility: +1 650 253 0000 (Google's real switchboard, not a support line)
 - Page: hxxps://sites[.]google[.]com/view/recovery-cases-review (dead link: no longer loads as of 21 December 2026; left defanged because a dead address can be registered again by someone else)
 - Pretext: a data breach at a service the target subscribes to
@@ -108,6 +108,6 @@ Risk ratings follow the qualitative approach of ISO 31000 and ISO/IEC 27005 (see
 - Never enter a password because a caller asked you to.
 - Hang up before you verify a request. A genuine organisation will let you call back.
 - Use the platform's own removal function the moment an unknown account claims your address. It worked here.
-- Report to the platform, the company named by the caller and the authorities. The thread I hold records no reply from the company's security address. A reply came on 5 December, to my third report.
+- Report to the platform, the company named by the caller and the authorities. My emails show no reply from the company's security address. The company replied on 5 December, to my third report.
 - Leaked contact data stays useful to scammers for years. The company told me in 2022 that my email address had leaked, and the call came in September 2026.
 - Keep dated evidence. It makes later reports easier to write and to check.

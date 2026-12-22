@@ -43,7 +43,7 @@ Other elements:
 - **E6.050 (administrative or criminal):** this was an attempted fraud, so I referred it outside, to Scamwatch, the FTC and IC3.
 - **E6.010, E6.020, E6.060 (documented plans, roles, annual testing):** not applicable to an individual.
 - **E5.020 to E5.040 (awareness training):** not documented in this record.
-- **Standard 9, Information Security Reporting to OVIC (E9.010):** This does not apply here. OVIC's Incident Notification Scheme (version 4.0, March 2026) covers Victorian public sector bodies. It asks them to report incidents affecting information at business impact level 2 or higher as soon as practical, and within 30 days of identifying them.
+- **Standard 9, Information Security Reporting to OVIC (E9.010):** This does not apply here. OVIC's Incident Notification Scheme (version 4.0, March 2026) covers Victorian public sector bodies. It asks them to report incidents that affect information at business impact level 2 or higher, as soon as they can and within 30 days of finding out.
 
 ### ASD: Information Security Manual, Guidelines for cyber security incidents (December 2026)
 
@@ -52,22 +52,22 @@ Other elements:
 | ISM-0576, ISM-1784 | An incident management policy and response plan, tested at least annually. | Not applicable to an individual. |
 | ISM-0125, ISM-1803 | An incident register recording when the incident occurred and was discovered, what happened, the response actions and who it was reported to. | This record holds those fields. |
 | ISM-0123 | Report incidents to the chief information security officer. | Not applicable to an individual. |
-| ISM-0140 | Report incidents to ASD as soon as possible. | Not done through ReportCyber. I reported to Scamwatch, which ASD's guidance names for scams. |
+| ISM-0140 | Report incidents to ASD as soon as possible. | I did not report through ReportCyber. I reported to Scamwatch, which ASD's guidance names for scams. |
 | ISM-0917 | On finding malicious code, isolate, scan and clean or rebuild. | Not triggered. The scan found nothing. |
-| ISM-0138 | Keep evidence integrity: log actions, keep chain of custody. | Partly met. I kept screenshots, the Google message headers and my reports. I saved the link, then deleted the browser history entry for privacy. The saved link, screenshots and reports are the record of the visit. |
+| ISM-0138 | Keep evidence integrity: log actions, keep chain of custody. | This was partly met. I kept screenshots, the Google message headers and my reports. I saved the link, then deleted the browser history entry for privacy. The saved link, screenshots and reports are the record of the visit. |
 | ISM-1213 | After remediation, keep enhanced monitoring until there is evidence the threat has gone. | Not documented in this record. |
 
 ### ASD guidance for individuals: Recover from scams
 
 ASD lists steps for a scam where you lost no money and gave no details. This is how I compared:
 
-- **Stop contact and record what happened:** done, and this record.
+- **Stop contact and record what happened:** done. This is the record.
 - **Report to Scamwatch and the platform:** done.
 - **Uninstall software added through the scammer's links and scan for malware:** nothing was installed. The scan found nothing.
 - **Review account activity and login history:** done.
 - **Change passwords, use passkeys, unique passwords and multi-factor authentication:** I changed my password and strengthened my Gmail security. I have not listed the exact settings.
-- **Report to ReportCyber:** not done. ASD directs people there if they lost money, had personal information stolen, or someone has access to their device, network or account without consent. I lost no money, entered only my email address and found no unauthorised access.
-- **IDCARE, which ASD's guidance names for data breaches:** not contacted.
+- **Report to ReportCyber:** I did not do this. ASD directs people there if they lost money, if they had personal information stolen, or if someone has access to their device, network or account without their consent. I lost no money, entered only my email address and found no unauthorised access.
+- **IDCARE, which ASD's guidance names for data breaches:** I did not contact them.
 
 ### Australian Government entities: PSPF
 

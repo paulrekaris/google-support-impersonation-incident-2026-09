@@ -76,9 +76,9 @@ If someone contacts you out of the blue about this guide, or offers to help with
 
 ## Handling calls from unknown numbers
 
-1. Where practical, do not answer calls from numbers you do not recognise. Let them go to voicemail. [Scamwatch](https://www.scamwatch.gov.au/types-of-scams/phone-scams) and [ACMA](https://www.acma.gov.au/phone-and-sms-scams) both advise this. A real caller can leave a message.
+1. If you can, do not answer calls from numbers you do not recognise. Let them go to voicemail. [Scamwatch](https://www.scamwatch.gov.au/types-of-scams/phone-scams) and [ACMA](https://www.acma.gov.au/phone-and-sms-scams) both advise this. A real caller can leave a message.
 2. If you answer, do not give your name or confirm any details. Ask who is calling, which organisation they are from and what it is about (my suggestion).
-3. Do not rely on the answers. A scammer can give a false name and may already know your name or address. The number on your screen can be faked.
+3. Do not trust the answers. A scammer can give a false name and may already know your name or address. The number on your screen can be faked.
 4. To check, hang up and call the organisation on a number you find yourself, such as on its official website. Do not use contact details the caller gives you.
 5. Do not rely on blocking numbers. Scammers can fake or change them. Instead, silence unknown callers on your phone, use a passkey or multi-factor authentication, and remove old recovery details, devices and app access you no longer need.
 
