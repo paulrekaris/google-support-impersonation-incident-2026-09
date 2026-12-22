@@ -122,6 +122,7 @@ Where a term comes from a standard or an agency, the source is named and is list
 - Australian Communications and Media Authority, "Phone and SMS scams": https://www.acma.gov.au/phone-and-sms-scams
 - National Cyber Security Centre (UK), "Phishing scams: If you've shared sensitive information", version 2.0, reviewed 5 September 2022: https://www.ncsc.gov.uk/collection/phishing-scams/what-to-do
 - National Anti-Scam Centre, Scamwatch, "What to do if you've been scammed": https://www.scamwatch.gov.au/stop-check-protect/what-to-do-if-youve-been-scammed
+- IDCARE, "What is a remote access scam?", fact sheet: https://www.idcare.org/fact-sheets/remote-access-scam
 - Google, "Google Account Security Scam via Phone Call": https://support.google.com/faqs/answer/17170932
 - US Federal Trade Commission, "How To Recognize and Avoid Phishing Scams": https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams
 

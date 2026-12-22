@@ -23,6 +23,7 @@ This is not legal, financial or security advice (see the [disclaimer](#disclaime
 ## Contents
 
 - **Start here:** [response-guide.md](response-guide.md): what to do if you get a call like this, grouped by urgency, how to handle unknown numbers, and where to report.
+- **To print:** [scam-call-checklist.pdf](scam-call-checklist.pdf): a one-page checklist to keep by the phone or share.
 - **The example:** [incident-record.md](incident-record.md): timeline, the Google email, warning signs, what I did, assessment, indicators, risks and lessons learnt.
 - **Background:** [standards-mapping.md](standards-mapping.md): how the response compares with ISO, OVIC, ASD and PSPF guidance, plus definitions and references.
 

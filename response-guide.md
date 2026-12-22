@@ -13,6 +13,8 @@ This is a general guide only. Every incident is different, and not every step wi
 
 If you hung up and gave nothing away, you may only need the critical steps, a quick check of your account and a report to Scamwatch. The later steps are for people who clicked a link, gave details or sent money, or who want to be thorough.
 
+For a one-page version to print, see the [scam call checklist](scam-call-checklist.pdf).
+
 If you are reading this late, start at the first step and work through those that apply to you.
 
 Steps are grouped by urgency. The sources behind them are under [How the steps were chosen](#how-the-steps-were-chosen).
@@ -25,8 +27,9 @@ ASD: Act now. ISO/IEC 27035-1: respond, contain.
 2. Do not click links. Do not give anyone remote access to your computer or accounts.
 3. Do not enter a password, read out any code or approve any sign-in prompt because a caller asks you to. A verification email that arrives while the caller is on the line was set off by the caller or an associate (from this incident).
 4. If you have already clicked a link, close the page and enter nothing more.
-5. If you gave a password or code, change the password now from a device you trust.
-6. If you sent money or gave bank or card details, contact your bank now using the number on its official website.
+5. If you let the caller connect to your computer or phone, disconnect that device from the internet now. Turn off Wi-Fi and mobile data, unplug the network cable, or switch on aeroplane mode. Then use a different device you trust to change your banking, email and social media passwords, and contact your bank as in step 7. This follows [IDCARE's advice on remote access scams](https://www.idcare.org/fact-sheets/remote-access-scam).
+6. If you gave a password or code, change the password now from a device you trust.
+7. If you sent money or gave bank or card details, contact your bank now using the number on its official website.
 
 [Google says it will never call you about your account security](https://support.google.com/faqs/answer/17170932). Other organisations, such as your bank, may call you. If one does, hang up and call back on the number on its official website.
 
@@ -45,7 +48,7 @@ ASD: Act now. ISO/IEC 27035-1: respond, contain.
 
 ASD: Act now and the start of Recover. ISO/IEC 27035-1: respond, eradicate and notify.
 
-1. Scan your computer for malware, if you have not already. Check downloads, installed apps and files for anything unfamiliar. Remove any software the scammer's links installed.
+1. Scan your computer for malware, if you have not already. Check downloads, installed apps and files for anything unfamiliar. Remove any software the scammer's links installed or the caller had you install. If the caller connected to your device, do this before you use it again, and ask a qualified technician if you are unsure.
 2. Change passwords on key accounts. Use passkeys where available, unique passwords and multi-factor authentication.
 3. Report the scam to the platform and to Scamwatch. Report through ReportCyber if you lost money, your personal information was stolen, or someone has access to your device, network or account without your consent. Contact IDCARE if your personal information is at risk. Links are under [Where to report](#where-to-report).
 4. Write down what happened while it is fresh, and update it as outcomes arrive (from this incident).

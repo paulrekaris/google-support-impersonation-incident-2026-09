@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- This policy stops the page from loading or sending anything over the network. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Suspicious call form</title>
+<meta name="author" content="Paul Rekaris">
+<meta name="description" content="Answer two questions about a suspicious call and get the steps that apply to you, in order of urgency.">
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161616);--ink:light-dark(#111,#f3f3f3);--soft:light-dark(#555,#b9b9b9);--line:light-dark(#8a8a8a,#777);--panel:light-dark(#f4f4f1,#222);--sign:#ffd400;--err:light-dark(#a40000,#ff9c94)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.in{max-width:720px;margin:auto;padding:0 18px}
+header{background:var(--sign);color:#111;padding:30px 0 26px}
+h1{font-size:clamp(34px,8vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px}
+header p{margin:0 0 6px;max-width:36em}
+h2{font-size:26px;line-height:1.2;margin:0 0 6px}
+h3{font-size:20px;line-height:1.25;margin:28px 0 8px}
+a{color:inherit;text-underline-offset:3px;overflow-wrap:anywhere}
+fieldset{border:0;margin:30px 0 0;padding:0}
+legend{font-size:21px;font-weight:700;line-height:1.25;padding:0;margin-bottom:10px}
+.pick{display:flex;gap:12px;align-items:center;min-height:52px;padding:10px 14px;margin:0 0 8px;border:1.5px solid var(--line);border-radius:8px;cursor:pointer}
+.pick:has(:checked){color-scheme:light;background:var(--sign);border-color:#111;color:#111}
+input[type=checkbox],input[type=radio]{flex:none;width:22px;height:22px;margin:0;accent-color:#111}
+button{font:inherit;font-weight:700;min-height:50px;padding:10px 22px;border-radius:8px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+button.main{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid #1f6fff;outline-offset:3px}
+.pick:has(:focus-visible){outline:3px solid #1f6fff;outline-offset:2px}
+.pick input:focus-visible{outline:0}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+#err{color:var(--err);font-weight:700;margin:14px 0 0}
+#err:empty{display:none}
+#plan{margin-top:44px;padding-top:30px;border-top:4px solid var(--ink);scroll-margin-top:0}
+#plan h2:focus{outline:0}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps label{display:flex;gap:14px;padding:13px 0;cursor:pointer}
+.steps input{margin-top:2px;accent-color:auto}
+.steps li:has(:checked) .t{color:var(--soft);text-decoration:line-through}
+.links{margin:-6px 0 14px 36px}
+.links a{display:inline-block;padding:6px 18px 6px 0}
+.now{color-scheme:light;background:var(--sign);color:#111;padding:18px 18px 8px;margin:22px -18px 0}
+.now h3{margin-top:0;font-size:24px}
+.now .steps li,.now .steps li:last-child{border-color:#8a7300}
+.now .steps li:last-child{border-bottom:0}
+.now .steps li:has(:checked) .t{color:#4a3e00}
+.now .steps input{accent-color:#111}
+.field{margin:0 0 14px}
+.field label{display:block;font-weight:600;margin-bottom:4px}
+.field input,.field textarea{width:100%;font:inherit;color:inherit;background:var(--bg);border:1.5px solid var(--line);border-radius:6px;padding:10px 12px;min-height:48px}
+.field textarea{min-height:104px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 16px}
+.copyof{display:none}
+.soft{color:var(--soft)}
+footer{margin-top:48px;background:var(--panel);padding:22px 0 34px;font-size:15px}
+footer p{margin:0 0 10px}
+@media(min-width:760px){.now{border-radius:8px}}
+@media print{
+ @page{margin:12mm 14mm}
+ :root,:root[data-theme]{color-scheme:light}
+ body{font-size:10.5pt;line-height:1.35}
+ .in{max-width:none;padding:0}
+ header{background:none;padding:0 0 2mm}h1{font-size:22pt;margin:0}
+ header p,#ask,.row,.noprint,#status{display:none!important}
+ #plan{border:0;margin:0;padding:0}h2{font-size:14pt}
+ h3,.now h3{font-size:12.5pt;margin:4mm 0 1mm;break-after:avoid}
+ .now{background:none;border:1.5pt solid #111;margin:3mm 0 0;padding:3mm 4mm 1mm;border-radius:0}.now h3{margin-top:0}
+ .steps label{padding:1.4mm 0;gap:3mm}.steps li{break-inside:avoid}.steps input{width:4mm;height:4mm;margin-top:.5mm}
+ .links{margin:-1mm 0 1.4mm 7mm}.links a{padding:0 5mm 0 0}
+ .steps li:has(:checked) .t,.now .steps li:has(:checked) .t{color:#111;text-decoration:none}
+ .field{margin-bottom:2mm;break-inside:avoid}.field input,.field textarea{display:none}
+ .copyof{display:block;border-bottom:.6pt solid #555;min-height:7mm;white-space:pre-wrap;overflow-wrap:anywhere}
+ footer{background:none;margin-top:5mm;padding:2mm 0 0;border-top:.6pt solid #555;font-size:8.5pt}footer p{margin:0 0 1mm}
+}
+</style>
+</head>
+<body>
+<header><div class="in">
+<h1>Got a suspicious call?</h1>
+<p><b>If the caller is still on the line, hang up now.</b> You do not owe them an explanation.</p>
+<p>Then answer two questions to get the steps that apply to you, most urgent first.</p>
+</div></header>
+<main class="in">
+<noscript><p><b>This form needs JavaScript.</b> The same steps are in the <a href="https://github.com/paulrekaris/google-support-impersonation-incident-2026-09/blob/main/response-guide.md">response guide</a>.</p></noscript>
+<form id="ask" autocomplete="off" novalidate>
+<fieldset><legend>1. What has happened so far? Tick all that apply.</legend>
+<label class="pick"><input type="checkbox" id="a-money" name="did" value="money">I sent money, or gave bank or card details</label>
+<label class="pick"><input type="checkbox" id="a-remote" name="did" value="remote">I let them connect to my computer or phone</label>
+<label class="pick"><input type="checkbox" id="a-pw" name="did" value="pw">I gave a password or code, or approved a sign-in prompt</label>
+<label class="pick"><input type="checkbox" id="a-link" name="did" value="link">I clicked a link or opened a page they sent me to</label>
+<label class="pick"><input type="checkbox" id="a-info" name="did" value="info">I gave other personal details, such as my address, date of birth or ID</label>
+<label class="pick"><input type="checkbox" id="a-email" name="did" value="email">I got an email saying my address was added to an account I do not know</label>
+<label class="pick"><input type="checkbox" id="a-none" name="did" value="none">None of these</label>
+</fieldset>
+<fieldset><legend>2. Who did they say they were?</legend>
+<label class="pick"><input type="radio" id="w-google" name="who" value="google">Google</label>
+<label class="pick"><input type="radio" id="w-business" name="who" value="business">A bank or another business</label>
+<label class="pick"><input type="radio" id="w-gov" name="who" value="gov">Police or a government agency</label>
+<label class="pick"><input type="radio" id="w-other" name="who" value="other">Someone else, or I am not sure</label>
+</fieldset>
+<p id="err" role="alert"></p>
+<div class="row"><button class="main" id="go" type="submit">Show my steps</button></div>
+<p class="soft">Your answers and notes stay on this device. The page does not send or save them.</p>
+</form>
+
+<section id="plan" hidden>
+<h2 id="planhead" tabindex="-1">Your steps</h2>
+<p id="intro"></p>
+<p id="count" class="noprint soft" aria-live="polite"></p>
+<div id="groups"></div>
+<h3>Your notes about the call</h3>
+<p class="noprint">Write down what you remember while it is fresh. Leave out passwords, codes and card numbers.</p>
+<div class="two">
+<div class="field"><label for="n-when">Date and time</label><input id="n-when" type="text" autocomplete="off"><div class="copyof"></div></div>
+<div class="field"><label for="n-number">Number shown</label><input id="n-number" type="text" inputmode="tel" autocomplete="off"><div class="copyof"></div></div>
+</div>
+<div class="field"><label for="n-who">Who they said they were</label><input id="n-who" type="text" autocomplete="off"><div class="copyof"></div></div>
+<div class="field"><label for="n-asked">What they asked for</label><textarea id="n-asked" autocomplete="off"></textarea><div class="copyof"></div></div>
+<div class="field"><label for="n-did">What I did</label><textarea id="n-did" autocomplete="off"></textarea><div class="copyof"></div></div>
+<p class="noprint"><b>Keep a copy before you close this page.</b> Your steps and notes clear when it closes.</p>
+<div class="row"><button class="main" id="print" type="button">Print or save as PDF</button><button id="copy" type="button">Copy as text</button><button id="reset" type="button">Start again</button></div>
+<p id="status" role="status"></p>
+<textarea id="manual" class="noprint" aria-label="Your steps and notes as text" readonly hidden style="width:100%;height:220px;font:inherit"></textarea>
+</section>
+</main>
+<footer><div class="in">
+<p><b>In immediate danger?</b> Call 000.</p>
+<p><b>Full guide:</b> <a href="https://github.com/paulrekaris/google-support-impersonation-incident-2026-09/blob/main/response-guide.md">github.com/paulrekaris/google-support-impersonation-incident-2026-09</a></p>
+<p>General information only, written for Australia. Not legal, financial or security advice. Contacts checked 22 December 2026.</p>
+<p>Paul Rekaris, 2026. Free to copy and share with credit under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+</div></footer>
+<script>
+{
+const $ = id => document.getElementById(id);
+const REPORTCYBER = [['cyber.gov.au/report', 'https://www.cyber.gov.au/report'], ['1300 292 371 (24 hours)', 'tel:1300292371']];
+const IDCARE = [['idcare.org', 'https://www.idcare.org/'], ['1800 595 160', 'tel:1800595160']];
+
+/* Each step: id, bold text, rest of the text, when to show it, links.
+   "a" holds the answers: a.money, a.remote, a.pw, a.link, a.info, a.email, a.none and a.who. */
+const GROUPS = [
+ ['Do this now', [
+  ['hangup', 'Hang up', 'if you have not already. Do not call the number back.', a => true],
+  ['offline', 'Disconnect the device they connected to.', 'Turn off Wi-Fi and mobile data, unplug the network cable, or switch on aeroplane mode. Use a different device for the steps below.', a => a.remote],
+  ['bank', 'Call your bank now', 'on the number on its official website. Ask it to stop any transactions and secure your accounts and cards.', a => a.money || a.remote],
+  ['password', 'Change the password now,', 'from a device you trust. If you use the same password anywhere else, change it there too.', a => a.pw],
+  ['remotepw', 'Change your banking, email and social media passwords', 'from a different device that you trust.', a => a.remote],
+  ['close', 'Close the page', 'and enter nothing more.', a => a.link],
+  ['nothing', 'Give them nothing more.', 'Do not click links, share passwords or codes, approve sign-in prompts or let anyone connect to your devices.', a => true],
+  ['google', 'Treat the call as a scam.', 'Google says it will never call you about your account security.', a => a.who === 'google', [['Google’s advice', 'https://support.google.com/faqs/answer/17170932']]],
+  ['verify', 'To check if the call was real,', 'use the number on the organisation’s official website.', a => a.who !== 'google']
+ ]],
+ ['Within the hour', [
+  ['evidence', 'Save the evidence:', 'screenshots, the calling number, times and any emails.', a => true],
+  ['claimed', 'Remove your address from the account you do not know.', 'Use the platform’s own removal option.', a => a.email],
+  ['account', 'Check your account', 'for sign-ins, devices, apps, forwarding rules or recovery details that are not yours.', a => true],
+  ['scan', 'Update your security software', 'and run a full scan.', a => a.link && !a.remote]
+ ]],
+ ['Later today', [
+  ['clean', 'Have the device checked before you use it again.', 'Remove any software the caller had you install, update your security software and run a full scan. If you are unsure, ask a qualified technician.', a => a.remote],
+  ['files', 'Check your downloads and installed apps', 'for anything unfamiliar.', a => a.link && !a.remote],
+  ['mfa', 'Change passwords on your main accounts.', 'Use a different password for each one. Turn on multi-factor authentication, or use a passkey.', a => !a.none],
+  ['scamwatch', 'Report the scam to Scamwatch.', '', a => true, [['scamwatch.gov.au', 'https://www.scamwatch.gov.au/report-a-scam']]],
+  ['reportcyber', 'Report it through ReportCyber', 'if you lost money, your personal information was stolen, or someone got into your device or account.', a => a.money || a.remote || a.pw || a.info, REPORTCYBER],
+  ['idcare', 'Contact IDCARE', 'for help if your personal information is at risk.', a => a.money || a.remote || a.pw || a.info, IDCARE],
+  ['sites', 'If they sent you to a Google Sites page, report it to Google.', 'Use “Report abuse” on the page itself, and enter nothing else.', a => a.link],
+  ['followup', 'Watch for follow-up calls,', 'including offers to recover lost money and callers who say they are police or ReportCyber. Never read out a one-time PIN.', a => true]
+ ]],
+ ['Within a week', [
+  ['business', 'If the caller named a business, tell that business.', 'Use the security or support contact on its official website.', a => !a.none || a.who === 'business'],
+  ['trading', 'Contact your state or territory consumer protection agency', 'if the caller impersonated an Australian business.', a => a.who === 'business', [['Find your agency', 'https://consumer.gov.au/consumers/consumer-protection-agencies']]]
+ ]],
+ ['Within 30 days', [
+  ['source', 'Work out how they found your details.', 'Check for breach notices from services you use.', a => !a.none],
+  ['recovery', 'Review your recovery details and account security,', 'then check them again from time to time.', a => !a.none]
+ ]]
+];
+
+const ask = $('ask'), plan = $('plan'), NOTES = ['n-when', 'n-number', 'n-who', 'n-asked', 'n-did'];
+const done = new Set();
+let shown = false;
+
+const answers = () => {
+ const a = {who: ask.elements.who.value};
+ ask.querySelectorAll('[name=did]:checked').forEach(e => a[e.value] = true);
+ return a;
+};
+const current = () => {
+ const a = answers();
+ return GROUPS.map(([title, steps]) => [title, steps.filter(s => s[3](a))]).filter(g => g[1].length);
+};
+const count = () => {
+ const ids = current().flatMap(g => g[1].map(s => s[0]));
+ $('count').textContent = ids.filter(i => done.has(i)).length + ' of ' + ids.length + ' done. Tick each step as you go.';
+};
+const draw = () => {
+ $('intro').textContent = answers().none
+  ? 'You gave nothing away, so this list is short.'
+  : 'Start at the top. If you are reading this late, the steps are still worth doing.';
+ $('groups').innerHTML = current().map(([title, steps], i) =>
+  `<div class="${i ? '' : 'now'}"><h3>${title}</h3><ul class="steps">` + steps.map(([id, bold, rest, , links]) =>
+   `<li><label><input type="checkbox" id="s-${id}" data-id="${id}"${done.has(id) ? ' checked' : ''}><span class="t"><b>${bold}</b> ${rest}</span></label>` +
+   (links ? `<div class="links">${links.map(([t, u]) => `<a href="${u}"${u.startsWith('http') ? ' target="_blank" rel="noopener noreferrer"' : ''}>${t}</a>`).join('')}</div>` : '') + '</li>').join('') +
+  '</ul></div>').join('');
+ count();
+};
+
+ask.addEventListener('change', e => {
+ if (e.target.name === 'did' && e.target.checked) {
+  const none = e.target.value === 'none';
+  ask.querySelectorAll('[name=did]').forEach(b => { if ((b.value === 'none') !== none) b.checked = false; });
+ }
+ $('err').textContent = '';
+ if (!shown) return;
+ plan.hidden = !ask.querySelector('[name=did]:checked');
+ if (!plan.hidden) draw();
+});
+ask.addEventListener('submit', e => {
+ e.preventDefault();
+ if (!ask.querySelector('[name=did]:checked')) {
+  $('err').textContent = 'Tick what has happened in question 1, or choose “None of these”.';
+  $('a-money').focus();
+  return;
+ }
+ shown = true;
+ plan.hidden = false;
+ draw();
+ $('planhead').focus({preventScroll: true});
+ plan.scrollIntoView();
+});
+$('groups').addEventListener('change', e => {
+ done[e.target.checked ? 'add' : 'delete'](e.target.dataset.id);
+ count();
+});
+
+/* Printing shows notes in full, however long they are. */
+const mirror = () => NOTES.forEach(i => $(i).nextElementSibling.textContent = $(i).value);
+NOTES.forEach(i => $(i).addEventListener('input', mirror));
+addEventListener('beforeprint', mirror);
+$('print').addEventListener('click', () => { mirror(); print(); });
+
+const asText = () => {
+ const out = ['Suspicious call: my steps and notes'];
+ for (const [title, steps] of current()) {
+  out.push('', title);
+  for (const [id, bold, rest, , links] of steps)
+   out.push(`[${done.has(id) ? 'x' : ' '}] ${bold} ${rest}`.trim() + (links ? ' ' + links.map(([t, u]) => u.startsWith('tel:') ? t : u).join(', ') : ''));
+ }
+ out.push('', 'My notes');
+ NOTES.forEach(i => out.push(document.querySelector(`label[for=${i}]`).textContent + ': ' + $(i).value));
+ return out.join('\n');
+};
+$('copy').addEventListener('click', async () => {
+ const box = $('manual');
+ try {
+  await navigator.clipboard.writeText(asText());
+  box.hidden = true;
+  $('status').textContent = 'Copied. Paste it into an email or a note to keep it.';
+ } catch {
+  box.value = asText();
+  box.hidden = false;
+  box.focus();
+  box.select();
+  $('status').textContent = 'Select the text below and copy it.';
+ }
+});
+
+let sure = 0;
+$('reset').addEventListener('click', e => {
+ if (!sure) {
+  e.target.textContent = 'Clear everything?';
+  sure = setTimeout(() => { sure = 0; e.target.textContent = 'Start again'; }, 5000);
+  return;
+ }
+ clearTimeout(sure);
+ sure = 0;
+ e.target.textContent = 'Start again';
+ ask.reset();
+ done.clear();
+ NOTES.forEach(i => $(i).value = '');
+ mirror();
+ $('manual').value = $('status').textContent = '';
+ $('manual').hidden = plan.hidden = true;
+ shown = false;
+ scrollTo(0, 0);
+ $('a-money').focus({preventScroll: true});
+});
+
+/* Ask before closing if there are notes that would be lost. */
+addEventListener('beforeunload', e => { if (NOTES.some(i => $(i).value.trim())) e.preventDefault(); });
+}
+</script>
+</body>
+</html>
