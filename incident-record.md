@@ -3,7 +3,7 @@
 Part of [Google Support impersonation: a social engineering incident record](README.md).
 
 Author: Paul Rekaris, independent researcher, Melbourne, Australia    
-Last updated: 22 December 2026
+Last updated: 23 December 2026
 
 Terms are defined in the [definitions](standards-mapping.md#definitions).
 
@@ -32,9 +32,9 @@ Note on sequence: this timeline follows my recollection when I reviewed the reco
 
 The message was a genuine Google notice titled "Verify recovery email". It said an unfamiliar Gmail account wanted to use my address as its recovery email, gave a code valid for 24 hours, and offered a link to remove my address from that account. I did not use or share the code. I used the removal link. The full headers are retained.
 
-This email is how the caller earned my trust. He told me to expect it, and it arrived within about a minute, in my own inbox, from Google's real system. Everything else he said I could have doubted. This one I could check, and it was real.
+This email made me trust the caller. He told me to expect it. About a minute later, a real email from Google arrived in my inbox.
 
-The caller had almost certainly triggered it. The email exists because someone entered my address as the recovery email for an account that, in all likelihood, he or his associates control. The email was real, but that says nothing about who caused it to be sent.
+The caller almost certainly triggered it. Google sent it because someone entered my address as the recovery email for another account. He or someone working with him probably controlled that account. The email was real, but it did not prove who the caller was.
 
 ## Warning signs
 
@@ -53,9 +53,9 @@ Looking back, these should have set off alarm bells sooner:
 2. Removed my address from the unknown account.
 3. Reviewed account security activity, signed-in devices, third-party connections and the browser.
 4. Immediately afterwards, searched my computer for malware and cookies, and checked my downloads, installed apps and files for unexpected activity and unfamiliar programs.
-5. Checked the Sites link on VirusTotal on 12 September 2026. It did not flag the link as unsafe. That is not proof the page was safe, and I treated it as hostile regardless.
+5. Checked the Sites link on VirusTotal on 12 September 2026. It did not flag the link as unsafe. That does not prove the page was safe. I still treated it as a scam.
 6. Strengthened my Gmail security settings and changed my password.
-7. Found nothing unexpected in the scan or in the file, download and app checks. Afterwards deleted my browser history for the link. I recorded the link before deleting the history entry. The deletion was a deliberate privacy measure, and the visit is documented in the retained screenshots and reports.
+7. Found nothing unexpected in the scan or in the file, download and app checks. I saved the link, then deleted the browser history entry for privacy. My screenshots and reports still show the visit.
 8. Preserved evidence: call details, the Google message, screenshots.
 9. Reported to the platform being abused (Google), the company named by the caller, and three public bodies (Scamwatch, the FTC and IC3).
 
@@ -63,9 +63,9 @@ Looking back, these should have set off alarm bells sooner:
 
 **In incident terms.** This was an attempted account compromise, stopped before the caller gained access. I found no evidence of unauthorised access, so I treat it as an incident and not a data breach. I rate the likelihood of it succeeding as possible, because the caller was convincing and I had already entered my email address. I rate the consequence as high, because access to an email account can be used to reset the passwords on other accounts. After the steps I took, I rate the residual risk as low to moderate.
 
-**Established.** The call was unsolicited. The recovery-email message was genuine Google mail. It arrived within a minute of the caller predicting it. No credential or code left my control. The Sites page no longer loads. Whether Google removed it, the operator took it down, or something else happened is not known.
+**Established.** The call was unsolicited. The recovery-email message was genuine Google mail. It arrived within a minute of the caller predicting it. I did not give the caller a password or code. The Sites page no longer loads. Whether Google removed it, the operator took it down, or something else happened is not known.
 
-**Inferred, not tested.** The prediction of a real Google email was probably meant to make the caller look like Google, and it did build my trust in him. A correct prediction shows that the caller controlled the trigger. It does not show that he worked for Google. By my recollection the email arrived before I entered my address on the Sites page, which suggests the caller already had my address. I have no way to confirm that.
+**Inferred, not tested.** The prediction of a real Google email was probably meant to make the caller look like Google, and it did build my trust in him. He could predict it because he or someone working with him had probably triggered it. That does not mean he worked for Google. By my recollection the email arrived before I entered my address on the Sites page, which suggests the caller already had my address. I have no way to confirm that.
 
 **Similar cases.** [Switzerland's National Cyber Security Centre described a similar scam](https://www.bacs.admin.ch/en/26w38-en) on 22 September 2026, ten days after my call. The attacker entered the victim's address as the recovery address for a Google account, which caused Google to send a genuine email. A caller claiming to be from Google Support then directed the victim to a login form on Google Sites. The similarities suggest a known method. They do not show that the same people were involved.
 
@@ -73,7 +73,7 @@ Looking back, these should have set off alarm bells sooner:
 
 ## Indicators
 
-Published so others can recognise the pattern. The call was international and carried a New York City area code. Caller ID can be spoofed and VoIP numbers are not tied to a place, so the prefix does not establish where the caller was.
+These details help others recognise the scam. The call was international and showed a New York City area code. Numbers can be faked, and internet (VoIP) numbers are not tied to a place. This does not show where the caller was.
 
 - Calling number: +1 646 807 XXXX (New York City area code, international call to Melbourne, 12 September 2026). The last four digits are masked because callers often spoof numbers, which can belong to unrelated people, and numbers are reassigned. The full number is held in my private evidence.
 - Name used: the caller gave a name. It is not published here, because it is likely an alias and could belong to an unrelated person. It is recorded in my private evidence.
@@ -96,14 +96,14 @@ Risk ratings follow the qualitative approach of ISO 31000 and ISO/IEC 27005 (see
 | A follow-up call impersonating police or ReportCyber and citing a fake cybercrime report built from breached data. Scamwatch warned of this pattern in December 2025 | Possible | High if acted on | Never read out a one-time PIN. Hang up and use contact details from the organisation's official site. |
 | A later attempt to take over the account through the recovery channel | Unlikely | High | Keep recovery details current. Use strong two-step verification. Review recovery settings after any unexpected Google message. |
 | The company named by the caller is not told, or does not act | Possible | Moderate | Report to that company directly and keep a copy. Do not rely on one channel. |
-| Over-reading one incident | Possible | Low | Describe it as a case study. Do not draw wider conclusions from one case. |
+| Reading too much into one incident | Possible | Low | Treat it as one example. |
 
 ## Lessons learnt
 
-- A correct prediction of a real email is not evidence of who is calling. The caller can trigger the email himself.
-- Entering even an email address on a page reached by phone tells the scammer that you are real and paying attention.
+- If a caller tells you to expect a real email and it arrives, he may have triggered it himself. It does not prove who he is.
+- If you enter even your email address on a page a caller sends you to, the scammer knows you are real and paying attention.
 - Scammers mention a service you really use to make the story believable. That does not mean there was a breach.
-- Google says it will never call you about your account security. A Google Sites page can be made by anyone and carries no authority from Google.
+- Google says it will never call you about your account security. Anyone can make a Google Sites page. It does not mean Google is behind it.
 - If a caller's reasons do not make sense, trust that feeling. If you are not sure, stay calm and polite, and hang up. You do not need to work out what is wrong first.
 - Never enter a password because a caller asked you to.
 - Hang up before you verify a request. A genuine organisation will let you call back.

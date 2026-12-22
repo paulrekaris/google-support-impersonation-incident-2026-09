@@ -3,27 +3,27 @@
 Part of [Google Support impersonation: a social engineering incident record](README.md).
 
 Author: Paul Rekaris, independent researcher, Melbourne, Australia  
-Last updated: 22 December 2026  
+Last updated: 23 December 2026  
 
-This file maps the incident in [incident-record.md](incident-record.md) against published frameworks, and gives the definitions and sources used across all four files.
+This file compares what I did in [the incident](incident-record.md) with published security guidance. It also lists the definitions and sources for all four files.
 
 This record is general information. See the [disclaimer](README.md#disclaimer).
 
 ## Mapping to ISO references
 
-Stage names are shortened. They follow the wording OVIC uses in Standard 6, which covers the same stages.
+I shortened the stage names. They use OVIC's wording from Standard 6, which covers the same stages.
 
 | Stage (ISO/IEC 27035-1:2023) | What happened | ISO/IEC 27001:2022 Annex A |
 |---|---|---|
 | Prepare | Not documented in this record. | 6.3 Awareness, education and training; 5.7 Threat intelligence |
-| Detect and report | Recognised the call as hostile. Reported to Google, the company named by the caller, Scamwatch, FTC, IC3. | 6.8 Information security event reporting; 5.5 Contact with authorities |
-| Assess and decide | Judged it a scam. Established that only an email address had been entered. | 5.25 Assessment and decision on information security events |
+| Detect and report | I recognised the call as hostile. Reported to Google, the company named by the caller, Scamwatch, FTC, IC3. | 6.8 Information security event reporting; 5.5 Contact with authorities |
+| Assess and decide | I decided it was a scam. I confirmed that I had entered only my email address. | 5.25 Assessment and decision on information security events |
 | Respond | Ended the call. Removed the address from the unknown account. Reviewed account activity. Scanned the computer and checked downloads, apps and files for unfamiliar programs. Checked the link on VirusTotal. Strengthened Gmail settings and changed the password. | 5.26 Response to information security incidents; 8.5 Secure authentication |
 | Learn lessons | This record. | 5.27 Learning from information security incidents; 5.28 Collection of evidence |
 
 ## Mapping to Victorian and Australian Government frameworks
 
-These frameworks bind organisations. This incident involved a personal Gmail account and no public sector information, so nothing in it was notifiable to OVIC, ASD or the Department of Home Affairs. As with the ISO standards, I use them to help structure the review and do not claim to conform to them. Requirements are paraphrased.
+These frameworks apply to organisations. This incident involved my personal Gmail account and no public sector information. I did not have to report it to OVIC, ASD or the Department of Home Affairs. I used the frameworks to organise the review and do not claim to meet them. Requirements are in plain English.
 
 ### OVIC: Victorian Protective Data Security Standards 2.0
 
@@ -32,8 +32,8 @@ Standard 6, Information Security Incident Management, sets five phases (element 
 | E6.030 phase | This incident |
 |---|---|
 | Plan and prepare | Not documented in this record. |
-| Detect and report | Recognised the call as hostile. Reported to Google, the company named by the caller, Scamwatch, the FTC and IC3. |
-| Assess and decide | Judged it a scam. Established that only an email address had been entered. |
+| Detect and report | I recognised the call as hostile. Reported to Google, the company named by the caller, Scamwatch, the FTC and IC3. |
+| Assess and decide | I decided it was a scam. I confirmed that I had entered only my email address. |
 | Respond: contain, eradicate, recover, notify | Ended the call. Removed my address from the unknown account. Scanned the computer. Changed the password. Notified the platform and the company named by the caller. |
 | Lessons learnt | This record. |
 
@@ -43,7 +43,7 @@ Other elements:
 - **E6.050 (administrative or criminal):** this was an attempted fraud, so I referred it outside, to Scamwatch, the FTC and IC3.
 - **E6.010, E6.020, E6.060 (documented plans, roles, annual testing):** not applicable to an individual.
 - **E5.020 to E5.040 (awareness training):** not documented in this record.
-- **Standard 9, Information Security Reporting to OVIC (E9.010):** OVIC's Incident Notification Scheme, version 4.0 of March 2026, applies to Victorian public sector bodies and sets notification for incidents affecting information at business impact level 2 or higher, as soon as practical and within 30 days of identification. Not triggered here.
+- **Standard 9, Information Security Reporting to OVIC (E9.010):** This does not apply here. OVIC's Incident Notification Scheme (version 4.0, March 2026) covers Victorian public sector bodies. It asks them to report incidents affecting information at business impact level 2 or higher as soon as practical, and within 30 days of identifying them.
 
 ### ASD: Information Security Manual, Guidelines for cyber security incidents (December 2026)
 
@@ -54,34 +54,34 @@ Other elements:
 | ISM-0123 | Report incidents to the chief information security officer. | Not applicable to an individual. |
 | ISM-0140 | Report incidents to ASD as soon as possible. | Not done through ReportCyber. I reported to Scamwatch, which ASD's guidance names for scams. |
 | ISM-0917 | On finding malicious code, isolate, scan and clean or rebuild. | Not triggered. The scan found nothing. |
-| ISM-0138 | Keep evidence integrity: log actions, keep chain of custody. | Partly met. I kept screenshots, the Google message headers and my reports. I recorded the link before deleting browser history for it, as a privacy measure, so the visit rests on those. |
+| ISM-0138 | Keep evidence integrity: log actions, keep chain of custody. | Partly met. I kept screenshots, the Google message headers and my reports. I saved the link, then deleted the browser history entry for privacy. The saved link, screenshots and reports are the record of the visit. |
 | ISM-1213 | After remediation, keep enhanced monitoring until there is evidence the threat has gone. | Not documented in this record. |
 
 ### ASD guidance for individuals: Recover from scams
 
-ASD's ACSC guidance for a scam where no money was lost and no details were given sets out steps. This incident against them:
+ASD lists steps for a scam where you lost no money and gave no details. This is how I compared:
 
 - **Stop contact and record what happened:** done, and this record.
 - **Report to Scamwatch and the platform:** done.
 - **Uninstall software added through the scammer's links and scan for malware:** nothing was installed. The scan found nothing.
 - **Review account activity and login history:** done.
-- **Change passwords, use passkeys, unique passwords and multi-factor authentication:** the password was changed and Gmail security strengthened. The specific measures are not recorded here.
-- **Report to ReportCyber, which ASD's guidance directs to cases where money was lost, personal information was stolen, or someone has access to a device, network or account without consent:** not filed. I lost no money, entered an email address only and found no unauthorised access.
+- **Change passwords, use passkeys, unique passwords and multi-factor authentication:** I changed my password and strengthened my Gmail security. I have not listed the exact settings.
+- **Report to ReportCyber:** not done. ASD directs people there if they lost money, had personal information stolen, or someone has access to their device, network or account without consent. I lost no money, entered only my email address and found no unauthorised access.
 - **IDCARE, which ASD's guidance names for data breaches:** not contacted.
 
 ### Australian Government entities: PSPF
 
-The Protective Security Policy Framework (Release 2025) binds Australian Government entities, who must report significant security incidents to the relevant authority, including the Department of Home Affairs. Not applicable. I have cited the framework and not its policy numbers, which I have not checked against the 2025 release.
+The Protective Security Policy Framework (Release 2025) binds Australian Government entities, who must report significant security incidents to the relevant authority, including the Department of Home Affairs. It does not apply here. I have left out its policy numbers because I have not checked them against the 2025 release.
 
 ## Definitions
 
-Where a term comes from a standard or an agency, the source is named and is listed in the references. Definitions are paraphrased.
+Definitions are in plain English. Sources are in brackets and listed in the references.
 
 | Term | Meaning |
 |---|---|
 | Attack surface | All the points where an attacker could try to get in. For a person, these include phone numbers, email accounts, recovery details and connected apps. |
 | Caller ID spoofing | Falsifying the number or name a call displays, so the call appears to come from another number or place. |
-| Case study | A detailed account of one incident. It illustrates a method and does not establish how common it is. |
+| Case study | A detailed account of one incident. It shows how something can happen. It cannot show how common it is. |
 | Defanging | Altering a web address or email address so it cannot be clicked or opened by accident, for example writing hxxps and putting the dots in brackets. |
 | Indicator | An observable trace of an attack, such as a phone number, web address or account name, recorded so that others can recognise the pattern. |
 | Information security event | An identified occurrence that indicates a possible breach of security policy or a failure of controls, or a previously unknown situation that may matter to security (ISO/IEC 27000). |
@@ -97,7 +97,7 @@ Where a term comes from a standard or an agency, the source is named and is list
 | ReportCyber | Australia's national cybercrime reporting tool, run jointly with police. Reports are sent to police for review. |
 | Residual risk | The risk that remains after treatment (ISO 31000, ISO/IEC 27005). |
 | Scamwatch | The National Anti-Scam Centre's service for reporting scams in Australia. |
-| Social engineering | Manipulating a person into an action or a disclosure, as opposed to breaking into a system by technical means. Here the recovery-email step made the caller look like Google. |
+| Social engineering | Tricking a person into doing something or giving something away, instead of hacking into a system. Here the recovery-email step made the caller look like Google. |
 | Vishing | Phishing by voice call. |
 | VoIP | Voice over internet protocol: a call carried over the internet. A VoIP number is not tied to a physical place. |
 

@@ -2,25 +2,25 @@
 
 [![Licence: CC BY 4.0](https://img.shields.io/badge/Licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/) [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1338--9578-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-1338-9578) [![About the author](https://img.shields.io/badge/About-the_author-green)](#about-the-author) [![Type: incident record](https://img.shields.io/badge/Type-Incident_record-lightgrey)](incident-record.md) ![Incident: September 2026](https://img.shields.io/badge/Incident-September_2026-lightgrey) [![Standards referenced: ISO 27035, OVIC VPDSS, ASD ISM](https://img.shields.io/badge/Standards_referenced-ISO_27035%2C_OVIC_VPDSS%2C_ASD_ISM-lightgrey)](standards-mapping.md) ![Last updated: December 2026](https://img.shields.io/badge/Last_updated-December_2026-lightgrey) [![Cite this record](https://img.shields.io/badge/Cite-this_record-lightgrey)](#how-to-cite)
 
-In September 2026 someone rang me claiming to be from Google Support. The caller said a financial services company whose newsletter I subscribe to had been breached. He already had my email address and phone number. I suffered no financial loss and found no sign that my account or data had been accessed. I later found that a similar scam had been reported in Switzerland. Details are in the [incident record](incident-record.md#assessment). This is a practical guide to handling calls like it and protecting your personal information. It uses my call as a case study of a personal cyber security incident.
+In September 2026 someone rang me claiming to be from Google Support. The caller said a financial services company whose newsletter I subscribe to had been breached. He already had my email address and phone number. I lost no money. I found no sign that anyone had got into my account or data. I later found that a similar scam had been reported in Switzerland. Details are in the [incident record](incident-record.md#assessment). This guide explains how to handle a call like this and protect your personal information. It uses my call as an example.
 
 Author: Paul Rekaris, independent researcher, Melbourne, Australia   
 ORCID: https://orcid.org/0009-0000-1338-9578      
-Last updated: 22 December 2026   
+Last updated: 23 December 2026   
 
 ## Purpose
 
 This guide is to help people spot a scam call and know what to do next.
 
-The call I received ended well, but the impact could have been high. If I had given my password and a code, the caller could have taken over my email account. From there he could have read my messages, reset the passwords on my other accounts and pretended to be me.
+My call ended well, but it could have gone badly. If I had given my password and a code, the caller could have taken over my email account. From there he could have read my messages, reset the passwords on my other accounts and pretended to be me.
 
 This can happen to anyone. In March 2025 Troy Hunt, the Australian security expert who runs the Have I Been Pwned website, [entered his password and a one-time code on a fake page](https://www.troyhunt.com/a-sneaky-phish-just-grabbed-my-mailchimp-mailing-list/) after receiving a phishing email. About 16,000 records from his mailing list were taken. He wrote that he was jet lagged and tired, and that the message created just enough urgency.
 
 I have written it up in detail because a real example is easier to learn from than general advice, and because [Google warns about this type of call](https://support.google.com/faqs/answer/17170932).
 
-Most readers only need the [response guide](response-guide.md). The other two files are there for anyone who wants the detail, such as people who advise others on scams or work in security or policy.
+Most readers only need the [response guide](response-guide.md). The other two files have more detail for people who work in security or policy or advise others about scams.
 
-This is not legal, financial or security advice (see the [disclaimer](#disclaimer)). It does not show how common this method is, or that the company the caller named was breached.
+This is not legal, financial or security advice (see the [disclaimer](#disclaimer)). This covers one call. It cannot show how common this scam is. It is not evidence that the company the caller named was breached.
 
 ## Contents
 
@@ -38,9 +38,9 @@ I ended the call, removed my address from that account, checked my account for u
 
 ## Scope and limits
 
-This is a case study of a single incident. It aims to raise awareness of this type of scam and to suggest practical ways to respond.
+This covers one incident. I wrote it to help people recognise this type of scam and know what to do.
 
-Original correspondence, screenshots and supporting evidence are retained privately by me and are not included here. Personal and potentially identifying information about third parties has been withheld.
+I kept the original emails, screenshots and other evidence. I did not publish them here. I also left out details that could identify other people.
 
 The caller named a financial services company whose newsletter I subscribe to. I have withheld its name for privacy and security reasons. I hold no evidence of a data breach at the company in 2026, and none has been confirmed to me. I only have the caller's word for it.
 
@@ -48,7 +48,7 @@ One known leak could explain how the caller linked me to the company. In 2022 th
 
 I do not know how the caller had my phone number. The company's email to me did not list phone numbers. A separate notice it issued in 2022, about another supplier, did list them, but I do not believe I gave the company my number and cannot verify it. Another leaked or scraped source, or a public listing, is possible, and I have not tested them.
 
-The ISO, OVIC, ASD and NIST references in [standards-mapping.md](standards-mapping.md) help structure the review. I do not claim to operate an information security management system or conform to any standard.
+I used ISO, OVIC, ASD and NIST guidance in [standards-mapping.md](standards-mapping.md) to organise the review. I do not claim to meet any of those standards.
 
 OVIC defines an information security incident as one or more related, identified security events that can harm an organisation, its assets or individuals, or compromise its operations. The call, the fake page and the recovery-email request were related events that could have harmed me, so I treat this as an incident. It did not affect public sector information.
 
