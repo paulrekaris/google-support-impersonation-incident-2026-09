@@ -2,7 +2,7 @@
 
 [![Licence: CC BY 4.0](https://img.shields.io/badge/Licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/) [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1338--9578-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-1338-9578) [![About the author](https://img.shields.io/badge/About-the_author-green)](#about-the-author) [![Type: incident record](https://img.shields.io/badge/Type-Incident_record-lightgrey)](incident-record.md) ![Incident: September 2026](https://img.shields.io/badge/Incident-September_2026-lightgrey) [![Standards referenced: ISO 27035, OVIC VPDSS, ASD ISM](https://img.shields.io/badge/Standards_referenced-ISO_27035%2C_OVIC_VPDSS%2C_ASD_ISM-lightgrey)](standards-mapping.md) ![Last updated: December 2026](https://img.shields.io/badge/Last_updated-December_2026-lightgrey) [![Cite this record](https://img.shields.io/badge/Cite-this_record-lightgrey)](#how-to-cite)
 
-In September 2026 someone rang me claiming to be from Google Support. The caller said a financial services company whose newsletter I subscribe to had been breached. He already had my email address and phone number. I suffered no financial loss and found no sign that my account or data had been accessed. This is a practical guide to handling calls like it and protecting your personal information. It uses my call as a case study of a personal cyber security incident.
+In September 2026 someone rang me claiming to be from Google Support. The caller said a financial services company whose newsletter I subscribe to had been breached. He already had my email address and phone number. I suffered no financial loss and found no sign that my account or data had been accessed. I later found that a similar scam had been reported in Switzerland. Details are in the [incident record](incident-record.md#assessment). This is a practical guide to handling calls like it and protecting your personal information. It uses my call as a case study of a personal cyber security incident.
 
 Author: Paul Rekaris, independent researcher, Melbourne, Australia   
 ORCID: https://orcid.org/0009-0000-1338-9578      
@@ -13,6 +13,8 @@ Last updated: 22 December 2026
 This guide is to help people spot a scam call and know what to do next.
 
 The call I received ended well, but the impact could have been high. If I had given my password and a code, the caller could have taken over my email account. From there he could have read my messages, reset the passwords on my other accounts and pretended to be me.
+
+This can happen to anyone. In March 2025 Troy Hunt, the Australian security expert who runs the Have I Been Pwned website, [entered his password and a one-time code on a fake page](https://www.troyhunt.com/a-sneaky-phish-just-grabbed-my-mailchimp-mailing-list/) after receiving a phishing email. About 16,000 records from his mailing list were taken. He wrote that he was jet lagged and tired, and that the message created just enough urgency.
 
 I have written it up in detail because a real example is easier to learn from than general advice, and because [Google warns about this type of call](https://support.google.com/faqs/answer/17170932).
 

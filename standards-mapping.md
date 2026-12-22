@@ -127,5 +127,6 @@ Where a term comes from a standard or an agency, the source is named and is list
 - Google, "Sign in with app passwords": https://support.google.com/accounts/answer/185833
 - National Cyber Security Centre (Switzerland), "Week 38: Genuine Google emails, fake support and a dangerous back door", 22 September 2026: https://www.bacs.admin.ch/en/26w38-en
 - US Federal Trade Commission, "How To Recognize and Avoid Phishing Scams": https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams
+- Troy Hunt, "A Sneaky Phish Just Grabbed my Mailchimp Mailing List", 25 March 2025: https://www.troyhunt.com/a-sneaky-phish-just-grabbed-my-mailchimp-mailing-list/
 
 The standards are copyright ISO and are cited by clause only.

@@ -41,15 +41,16 @@ ASD: Act now. ISO/IEC 27035-1: respond, contain.
 
 1. Capture evidence: screenshots, the calling number, times, and the full headers of any email. Pages like the one used here can disappear (from this incident).
 2. If an unknown account has claimed your address, use the platform's own removal option (from this incident).
-3. Review account activity, signed-in devices, third-party connections, forwarding rules, delegated access and recovery details. Remove anything you do not recognise. If you gave your password or a code, also sign out of all active sessions and delete every [app password](https://support.google.com/accounts/answer/185833), which lets an app or device access your Google Account. This follows [advice from Switzerland's National Cyber Security Centre](https://www.bacs.admin.ch/en/26w38-en).
-4. If you clicked a link, update your security software and start a full scan. ASD, the UK's NCSC and the US FTC all advise a scan if you may have opened something harmful.
+3. Review account activity, signed-in devices, third-party connections, forwarding rules, delegated access and recovery details. Remove anything you do not recognise.
+4. If you gave your password or a code, sign out of all active sessions. Then open [your Google app passwords](https://myaccount.google.com/apppasswords) and delete every entry. If the page is unavailable or empty, there may be nothing to delete. This follows [advice from Switzerland's National Cyber Security Centre](https://www.bacs.admin.ch/en/26w38-en).
+5. If you clicked a link, update your security software and start a full scan. ASD, the UK's NCSC and the US FTC all advise a scan if you may have opened something harmful.
 
 ### Important: do the same day
 
 ASD: Act now and the start of Recover. ISO/IEC 27035-1: respond, eradicate and notify.
 
 1. Scan your computer for malware, if you have not already. Check downloads, installed apps and files for anything unfamiliar. Remove any software the scammer's links installed or the caller had you install. If the caller connected to your device, do this before you use it again, and ask a qualified technician if you are unsure.
-2. Change passwords on key accounts. Use passkeys where available, unique passwords and multi-factor authentication.
+2. Change passwords on key accounts. Use passkeys where available, unique passwords and multi-factor authentication. If someone got into your Google Account, change any passwords saved in it, starting with your bank and email.
 3. Report the scam to the platform and to Scamwatch. Report through ReportCyber if you lost money, your personal information was stolen, or someone has access to your device, network or account without your consent. Contact IDCARE if your personal information is at risk. Links are under [Where to report](#where-to-report).
 4. Write down what happened while it is fresh, and update it as outcomes arrive (from this incident).
 5. Expect follow-up contact, including offers to recover lost money and calls that impersonate police or ReportCyber. Never read out a one-time PIN. Hang up and use contact details from the organisation's official website.
