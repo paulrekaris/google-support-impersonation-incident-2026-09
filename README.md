@@ -2,7 +2,7 @@
 
 [![Licence: CC BY 4.0](https://img.shields.io/badge/Licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/) [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1338--9578-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-1338-9578) [![Type: incident record](https://img.shields.io/badge/Type-Incident_record-lightgrey)](incident-record.md) ![Incident: September 2026](https://img.shields.io/badge/Incident-September_2026-lightgrey) [![Standards referenced: ISO 27035, OVIC VPDSS, ASD ISM](https://img.shields.io/badge/Standards_referenced-ISO_27035%2C_OVIC_VPDSS%2C_ASD_ISM-lightgrey)](standards-mapping.md) ![Last updated: December 2026](https://img.shields.io/badge/Last_updated-December_2026-lightgrey) [![Cite this record](https://img.shields.io/badge/Cite-this_record-lightgrey)](#how-to-cite)
 
-In September 2026 someone rang me claiming to be from Google Support. The caller said a financial services company whose newsletter I subscribe to had been breached. I gave him nothing beyond my email address and lost nothing. This is a practical guide to handling calls like it, with mine as the example.
+In September 2026 someone rang me claiming to be from Google Support. The caller said a financial services company whose newsletter I subscribe to had been breached. I gave him nothing beyond my email address and lost nothing. This is a practical guide to handling calls like it and protecting your personal information. It uses my call as a case study of a personal cyber security incident.
 
 Author: Paul Rekaris, independent researcher, Melbourne, Australia   
 ORCID: https://orcid.org/0009-0000-1338-9578      
