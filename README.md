@@ -1,6 +1,6 @@
 # Google Support impersonation: a social engineering incident record
 
-[![Licence: CC BY 4.0](https://img.shields.io/badge/Licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/) [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1338--9578-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-1338-9578) [![About the author](https://img.shields.io/badge/About-the_author-green)](#about-the-author) [![Type: incident record](https://img.shields.io/badge/Type-Incident_record-lightgrey)](incident-record.md) ![Incident: September 2026](https://img.shields.io/badge/Incident-September_2026-lightgrey) [![Standards referenced: ISO 27035, OVIC VPDSS, ASD ISM](https://img.shields.io/badge/Standards_referenced-ISO_27035%2C_OVIC_VPDSS%2C_ASD_ISM-lightgrey)](standards-mapping.md) ![Last updated: December 2026](https://img.shields.io/badge/Last_updated-December_2026-lightgrey) [![Cite this record](https://img.shields.io/badge/Cite-this_record-lightgrey)](#how-to-cite)
+[![Licence: CC BY 4.0](https://img.shields.io/badge/Licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25547803-blue)](https://doi.org/10.5281/zenodo.25547803) [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1338--9578-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-1338-9578) [![About the author](https://img.shields.io/badge/About-the_author-green)](#about-the-author) [![Type: incident record](https://img.shields.io/badge/Type-Incident_record-lightgrey)](incident-record.md) ![Incident: September 2026](https://img.shields.io/badge/Incident-September_2026-lightgrey) [![Standards referenced: ISO 27035, OVIC VPDSS, ASD ISM](https://img.shields.io/badge/Standards_referenced-ISO_27035%2C_OVIC_VPDSS%2C_ASD_ISM-lightgrey)](standards-mapping.md) ![Last updated: December 2026](https://img.shields.io/badge/Last_updated-December_2026-lightgrey) [![Cite this record](https://img.shields.io/badge/Cite-this_record-lightgrey)](#how-to-cite)
 
 In September 2026 someone rang me claiming to be from Google Support. The caller said a financial services company whose newsletter I subscribe to had been breached. He already had my email address and phone number. I lost no money. I found no sign that anyone had got into my account or data. I later found that a similar scam had been reported in Switzerland. Details are in the [incident record](incident-record.md#assessment). This guide explains how to handle a call like this and protect your personal information. It uses my call as an example.
 
@@ -54,7 +54,9 @@ OVIC defines an information security incident as one or more related, identified
 
 ## How to cite
 
-Rekaris, P. (2026). Google Support impersonation: a social engineering incident record. GitHub. https://github.com/paulrekaris/google-support-impersonation-incident-2026-09
+Rekaris, P. (2026). Google Support impersonation: a social engineering incident record (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25547804
+
+To cite all versions, use https://doi.org/10.5281/zenodo.25547803. It always opens the latest version.
 
 The citation details are also in [CITATION.cff](CITATION.cff).
 
